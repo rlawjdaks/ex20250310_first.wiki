@@ -1,7 +1,7 @@
 Welcome to the ex20250310_first wiki!
 
 [네이버~](https://www.naver.com)
-
+* [[c언어 주요 문법 정리]]
 ...
 ## 1. 연습 제목 1
 - 메롱1
